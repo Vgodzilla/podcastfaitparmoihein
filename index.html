@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quête de l’Aménageur</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=VT323&amp;display=swap">
+<style>
+:root{--bg:#c9dca4;--pan:#eaf3d2;--ink:#1b2a16;--acc:#0f766e;--ok:#166534;--bad:#be123c;--ln:#6d28d9;--px:"Press Start 2P",ui-monospace,Menlo,monospace;--tx:"VT323",ui-monospace,Menlo,monospace;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14102b;--pan:#221a4a;--ink:#f2ecff;--acc:#35e0c2;--ok:#7dff6b;--bad:#ff5c8a;--ln:#7a5cff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14102b;--pan:#221a4a;--ink:#f2ecff;--acc:#35e0c2;--ok:#7dff6b;--bad:#ff5c8a;--ln:#7a5cff;color-scheme:dark}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--tx);font-size:23px;line-height:1.25;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.06) 3px 4px)}
+#app{max-width:620px;margin:0 auto;padding:12px 14px 30px}
+.hud{display:flex;justify-content:space-between;font-family:var(--px);font-size:10px;padding:8px 0}
+.box{background:var(--pan);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ln);padding:14px;margin:10px 6px 14px 0}
+h1,h2{font-family:var(--px);line-height:1.6;margin:0 0 10px}
+h1{font-size:17px;text-align:center;color:var(--acc)}
+h2{font-size:11px}
+button{display:block;font-family:var(--px);font-size:10px;color:var(--ink);background:var(--pan);border:4px solid var(--ink);box-shadow:4px 4px 0 var(--ln);padding:12px;margin:8px 4px 8px 0;cursor:pointer;width:calc(100% - 4px);text-align:left;line-height:1.7}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:active:not(:disabled){transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ln)}
+button:disabled{opacity:.5;cursor:default}
+button.go{background:var(--acc);color:var(--bg);text-align:center}
+button.ok,button.ok:disabled{background:var(--ok);color:var(--bg);opacity:1}
+button.bad,button.bad:disabled{background:var(--bad);color:var(--bg);opacity:1}
+.guide{display:flex;gap:14px;align-items:flex-start}
+.av{font-size:46px;line-height:1}
+.q{font-size:26px}
+.c{text-align:center}
+.big{font-size:56px;line-height:1.1}
+.blink{animation:b 1s steps(2) infinite}
+@keyframes b{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.blink{animation:none}}
+</style><script type='text/javascript' nonce='88jsofm56M3sHOTvhuH4nQ==' src='https://8a302c31-0993-49d0-8caf-8d0cd924fcc1.frame.claudeusercontent.com/ZuGlChEePyxXt4hzVo5z3rhwDJAge05LvLr1aZ1zcIGUf-42CY2VZKazoalzRCcu35h-sHUQQAhVaABP35rqy274pC7SA0lpW-oW5ufRi3mc3oX6WwEIdk1hUa16rvu4oxgi3rno7yrByiD1uyVlRwa4YgJ_PUCZGPzejU5hvOeM0yi2FsLBMiZU0ImnqjNd40OZqz-C_ETnKztwRIWmH_r4JcNgUWBjdD2NlyBmfAROdhJbaFNYCvN2j8-sl4Rui8T93UljkC3TtQ8ckxs6DyTFCGmXFkdQqmFrH5rVvOPmeNCmnRyYqDIHYr2o7SxKHvWMLvcY4VwvWCGfgx1YRsh8L1xK1POxlgWXsdSgF3xk2Hlp6nORaYORbXgA0Ucq7c4uIVqk45p5P3KMGt0pjGhpJvQU6A9uCdCf18s5OXngHRtFrft61t3DWuH93_GZRFFL-CyYLDMxgFp0r1-oR0kdjeHw6WdmNwVX7B2uIdE0Hig9_moRfeiGPZaMPgcWJzYsJpt9d66C5WYt1KhJfJZQ1xL2ujqN--0GAatadUFnUzSAcgQY1hokoSbsnQnvlLxLHqL1_FEspKXBPXDVZ48M9lFqaE7xlMFY_4qXtb_W0Wvq8zTcX9eVxmwRnIAs2OGPpDrenFB0pPc01sSnQHrnSEqeTWLfAIeNVhPZLVvX4wCHnV7ios1ios_9S7dsCsUXU3IPLqfpI_rUQfv1oQ'></script></head><body><div id="app"></div>
+<script>
+const Q=(q,a,b,c,e)=>({q,a:[a,b,c],e}),O=(q,o,e)=>({q,o,e});
+const L=[
+{n:"Le Village des Plans",i:"🏘️",t:[
+"Bienvenue, apprenti aménageur ! Je suis Maître Plan. Je t’accompagne dans ta quête : réussir ton contrôle de maîtrise d’ouvrage.",
+"Construire un immeuble, c’est poser une brique. Aménager, c’est préparer tout un morceau de ville : terrains, routes, réseaux, écoles, espaces publics.",
+"Une opération d’aménagement (OA) répond à l’article L300-1 du Code de l’urbanisme ET à 5 critères : initiative publique, équipements publics d’ampleur, complexité, taille du secteur, intervention foncière. Astuce : c’est public, gros, compliqué, et ça touche au foncier !"],c:[
+Q("Qui est à l’initiative d’une opération d’aménagement ?","Une personne publique (la collectivité)","Un promoteur privé seul","Les habitants seuls","Critère n°1 : l’initiative publique."),
+Q("Lequel N’EST PAS un critère d’une OA ?","Un seul permis de construire suffit","Des équipements publics d’ampleur","Une intervention foncière","Une OA est complexe et prépare tout un secteur, pas un simple permis."),
+Q("Quel article du Code de l’urbanisme définit l’OA ?","L300-1","L442-1 (lotissement)","L311-1 (ZAC)","L300-1 donne les objets d’une OA ; la jurisprudence ajoute 5 critères.")]},
+{n:"La Guilde des Acteurs",i:"🛡️",t:[
+"Une OA réunit de nombreux acteurs. Les élus décident et portent le projet. Le chef de projet pilote au quotidien et fait adhérer les partenaires.",
+"L’EPF achète du foncier, l’ANRU finance la rénovation urbaine, les bailleurs gèrent le logement social, les promoteurs construisent, les bureaux d’études conçoivent.",
+"Retiens : le maître d’ouvrage commande et paie ; le maître d’œuvre conçoit et suit les travaux ; l’AMO conseille le maître d’ouvrage."],c:[
+Q("Qui décide et porte politiquement le projet ?","Les élus","Le bureau d’études","Le promoteur","Les élus au cœur du processus : c’est une clé de réussite."),
+Q("Quel acteur achète du foncier avec des financements spécifiques ?","L’EPF","Le bailleur social","Le commissaire-enquêteur","L’établissement public foncier aide les collectivités à acheter des terrains."),
+Q("Le maître d’ouvrage, c’est celui qui…","commande et paie","conçoit les plans et suit le chantier","anime l’enquête publique","Celui qui conçoit et suit le chantier, c’est le maître d’œuvre."),
+Q("Qui coordonne l’opération et fait adhérer les partenaires ?","Le chef de projet","Le préfet","Le notaire","Il conduit l’opération, aide à décider et organise les validations.")]},
+{n:"Le Donjon des Études",i:"🏰",t:[
+"Avant de lancer une opération, on étudie ! Le chef de projet recrute une équipe pluridisciplinaire (architecte, paysagiste, sociologue, économiste…).",
+"Le diagnostic doit être exhaustif et honnête : milieu humain, physique (sol, topographie), naturel (faune, flore) et foncier. Puis on le partage et on hiérarchise les enjeux, car on ne peut pas tout régler d’un coup.",
+"Ensuite : parti pris et plan guide, plusieurs scénarios comparés (coût, faisabilité, avantages, risques), puis décision selon 4 faisabilités. Les études réglementaires (environnement…) peuvent tout bloquer : on les lance tôt !"],c:[
+O("Remets les étapes des études dans l’ordre !",["Diagnostic complet","Partage et hiérarchie des enjeux","Parti pris et plan guide","Comparaison des scénarios","Faisabilités et décision"],"Comprendre, partager, imaginer, comparer, décider."),
+Q("Quelles sont les 4 faisabilités ?","Technique, économique, réglementaire, politique","Sociale, culturelle, sportive, locale","Foncière, fiscale, civile, pénale","Elles conditionnent la décision de réaliser l’opération."),
+Q("Un bon diagnostic doit être…","exhaustif et honnête","rapide et rassurant","limité au foncier","Il doit être non complaisant pour orienter la décision."),
+Q("À Téteghem, pourquoi le terrain derrière la mairie a-t-il été refusé ?","Présence de biches (espèces protégées)","Manque d’argent","Refus des habitants","Une étude environnementale peut bloquer un projet : on la lance tôt.")]},
+{n:"La Place des Habitants",i:"🗣️",t:[
+"La participation des habitants a 5 niveaux. Beaucoup de collectivités pensent en faire, mais dépassent rarement le niveau 3.",
+"1 Informer (article de journal). 2 Sensibiliser (explication plus longue). 3 Consulter (on demande l’avis : enquête publique). 4 Concerter (on négocie). 5 Co-produire (décision commune).",
+"La concertation préalable est obligatoire pour une ZAC : son absence est un motif d’annulation."],c:[
+O("Range les 5 niveaux de participation, du plus faible au plus fort !",["Informer","Sensibiliser","Consulter","Concerter","Co-produire"],"Les collectivités dépassent rarement le niveau 3."),
+Q("Un article dans le journal municipal, c’est quel niveau ?","Niveau 1 : informer","Niveau 3 : consulter","Niveau 5 : co-produire","On informe sans faire participer à l’élaboration du projet."),
+Q("On demande l’avis des habitants par une enquête publique : quel niveau ?","Niveau 3 : consulter","Niveau 1 : informer","Niveau 5 : co-produire","L’avis est demandé, mais la collectivité n’est pas obligée de le suivre."),
+Q("Pour quel outil la concertation préalable est-elle obligatoire ?","La ZAC","Un simple permis de construire","Une vente amiable","Son absence ou son insuffisance est un motif d’annulation.")]},
+{n:"L’Atelier du Montage",i:"⚙️",t:[
+"Qui réalise ? En régie, la collectivité fait elle-même et porte tous les risques. En concession d’aménagement, un aménageur réalise après mise en concurrence et supporte tout ou partie des risques.",
+"La ZAC sert aux grosses opérations complexes : initiative publique, concertation, programme d’équipements publics, contrôle fort de la collectivité. Un lotissement, lui, divise des terrains.",
+"Financer : par défaut, la taxe d’aménagement (TA, 1 à 5 %). Trois alternatives : TA majorée (jusqu’à 20 %, décision de la commune), participation en ZAC, et PUP (contrat négocié avec un privé, 10 ans max)."],c:[
+Q("Dans une concession d’aménagement, qui supporte tout ou partie des risques ?","L’aménageur","Les habitants","Le commissaire-enquêteur","Le risque est transféré à l’aménageur."),
+Q("Quel mode laisse tous les risques à la collectivité ?","La régie","La concession","Le PUP","En régie, la collectivité est maître d’ouvrage à ses risques et périls."),
+Q("Pourquoi choisir une ZAC plutôt qu’un lotissement ?","Grosse opération complexe, initiative publique, équipements publics","Diviser trois terrains privés","Éviter toute concertation","Le lotissement divise des terrains ; la ZAC porte un vrai projet urbain."),
+Q("Qu’est-ce qu’un PUP ?","Un contrat négocié avec un privé qui finance des équipements","Une taxe fixée seule par la commune","Une enquête publique","Le privé paie la part d’équipements induite par son projet."),
+Q("Durée maximale d’un PUP ?","10 ans","3 ans","5 ans","ZAD 6 ans, TA majorée 3 ans reconductibles, DUP 5 ans, PUP 10 ans."),
+Q("Dans une ZAC (avec participation), la taxe d’aménagement est…","exonérée","doublée","la seule ressource","Elle est aussi exonérée dans un périmètre de PUP.")]},
+{n:"La Forteresse du Foncier",i:"🏯",t:[
+"Trois outils, trois sens. Préemption : la collectivité prend la place de l’acheteur d’un bien mis en vente. Délaissement : le propriétaire demande à la collectivité de lui acheter son bien. Expropriation : la collectivité force la vente.",
+"L’amiable est le premier réflexe ; l’expropriation est le dernier recours. Elle a une phase administrative (DUP, cessibilité) puis une phase judiciaire (le juge transfère la propriété et fixe l’indemnité).",
+"DUP : délibération motivée, dossier en préfecture, enquête publique, arrêté préfectoral valable 5 ans."],c:[
+Q("Préemption : la collectivité…","prend la place de l’acheteur d’un bien mis en vente","force le propriétaire à vendre","demande au propriétaire de lui céder","Elle profite d’une occasion de vente."),
+Q("Un propriétaire dans un périmètre de projet demande à la collectivité de lui acheter son bien : c’est…","le droit de délaissement","l’expropriation","la préemption","Le propriétaire force la main à la collectivité."),
+Q("Quel est le dernier recours foncier ?","L’expropriation","La voie amiable","La préemption","On commence par les outils les moins contraignants."),
+O("Remets la procédure d’expropriation dans l’ordre !",["Délibération motivée","Dossier déposé en préfecture","Enquête publique","Arrêté préfectoral de DUP","Enquête parcellaire et cessibilité","Le juge transfère la propriété"],"Administrative d’abord, judiciaire à la fin.")]},
+{n:"Le Boss : l’Examen",i:"👾",t:[
+"Dernier combat ! Questions pièges classiques de l’examen. Attention aux durées et aux confusions. Courage !"],c:[
+Q("Durée d’une ZAD ?","6 ans renouvelables","3 ans","10 ans maximum","Piège classique : ne confonds pas les durées."),
+Q("Durée minimale d’une enquête publique avec étude d’impact ?","1 mois","15 jours","1 semaine","Enquête environnementale : au moins 1 mois ; de droit commun : au moins 15 jours."),
+Q("Quel mode est le plus fréquent pour réaliser une OA ?","La concession d’aménagement","La cession foncière avec charges","La régie","Attention : la cession foncière avec charges n’est pas une procédure d’aménagement."),
+Q("Qui prononce le transfert de propriété lors d’une expropriation ?","Le juge de l’expropriation","Le préfet","Le maire","Phase administrative : DUP et cessibilité. Phase judiciaire : le juge."),
+Q("Quel taux maximal pour la TA majorée ?","20 %","5 %","10 %","Droit commun : 1 à 5 %. TA majorée : jusqu’à 20 %."),
+Q("Que faut-il faire avant de choisir un outil ?","Analyser contexte, foncier, financement et portage politique","Choisir la ZAC dans tous les cas","Attendre un promoteur","Il n’y a pas d’outil unique : chaque opération est différente.")]}
+];
+const $=s=>document.querySelector(s),sh=a=>[...a].sort(()=>Math.random()-.5),A=$("#app");
+let S={xp:0,open:1},cur,hp,si,steps,gain,T,typing;
+const hearts=()=>"❤️".repeat(hp)+"🖤".repeat(3-hp);
+const hud=x=>`<div class="hud"><span>XP ${S.xp}</span><span>${x||""}</span></div>`;
+function title(){A.innerHTML=`<div class="box"><h1>QUÊTE DE L’AMÉNAGEUR</h1><p class="c">Apprends la maîtrise d’ouvrage urbaine, niveau par niveau.</p><p class="c big">🏗️</p></div><button class="go blink" id="s">▶ START</button>`;$("#s").onclick=map}
+function map(){A.innerHTML=hud("CARTE")+`<h2>Choisis ton niveau</h2>`+L.map((l,i)=>`<button data-i="${i}" ${i<S.open?"":"disabled"}>${i<S.open?l.i:"🔒"} Niveau ${i+1} : ${l.n}</button>`).join("");A.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>start(+b.dataset.i))}
+function start(i){cur=i;hp=3;si=0;gain=0;steps=[...L[i].t.map(x=>({x})),...L[i].c];step()}
+function step(){
+ if(si>=steps.length)return win();
+ const s=steps[si];
+ if(s.x!==undefined){
+  A.innerHTML=hud(hearts())+`<div class="box guide"><div class="av">🧙</div><div><h2>Niveau ${cur+1} : ${L[cur].n}</h2><div id="t" style="min-height:130px"></div></div></div><button class="go" id="n">▶ SUIVANT</button>`;
+  const el=$("#t");let i=0;typing=true;clearInterval(T);
+  T=setInterval(()=>{el.textContent=s.x.slice(0,++i);if(i>=s.x.length){clearInterval(T);typing=false}},14);
+  $("#n").onclick=()=>{if(typing){clearInterval(T);el.textContent=s.x;typing=false}else{si++;step()}};
+ }else if(s.a)qcm(s);else ord(s);
+}
+function qcm(s){
+ const o=sh(s.a.map((t,i)=>({t,r:!i})));
+ A.innerHTML=hud(hearts())+`<div class="box"><div class="q">${s.q}</div></div>`+o.map((x,i)=>`<button data-i="${i}">${x.t}</button>`).join("")+`<div id="f"></div>`;
+ const B=[...A.querySelectorAll("[data-i]")];
+ B.forEach((b,i)=>b.onclick=()=>{
+  B.forEach((c,j)=>{c.disabled=true;if(o[j].r)c.classList.add("ok")});
+  if(o[i].r)gain+=10;else{b.classList.add("bad");hp--}
+  A.querySelector(".hud span:last-child").textContent=hearts();
+  $("#f").innerHTML=`<div class="box"><b>${o[i].r?"✔ Bien joué ! +10 XP":"✘ Aïe ! −1 vie"}</b><br>${s.e}</div><button class="go" id="n">▶ SUIVANT</button>`;
+  $("#n").onclick=()=>{if(hp<=0)return lose();si++;step()};
+ });
+}
+function ord(s,p=[],m=""){
+ const pool=s.o.slice().sort((a,b)=>(a.length*7%5)-(b.length*7%5)||b.localeCompare(a));
+ const fin=p.length==s.o.length;
+ A.innerHTML=hud(hearts())+`<div class="box"><div class="q">${s.q}</div><p>${p.map((x,i)=>`${i+1}. ${x}`).join("<br>")||"Choisis la 1re étape…"}</p>${m?`<b>${m}</b>`:""}</div>`+
+ (fin?`<div class="box"><b>✔ Parfait ! +${s.o.length*4} XP</b><br>${s.e}</div><button class="go" id="n">▶ SUIVANT</button>`:pool.filter(x=>!p.includes(x)).map(x=>`<button data-x="${x}">${x}</button>`).join(""));
+ A.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>{
+  const x=b.dataset.x;
+  if(x===s.o[p.length]){gain+=4;ord(s,[...p,x])}
+  else{hp--;if(hp<=0)return lose();ord(s,p,"✘ Pas celui-là ! −1 vie")}
+ });
+ const n=$("#n");if(n)n.onclick=()=>{si++;step()};
+}
+function win(){
+ const b=hp*5,last=cur==L.length-1;S.xp+=gain+b;S.open=Math.max(S.open,cur+2);
+ A.innerHTML=hud()+`<div class="box"><h1>${last?"🏆 DIPLÔME !":"NIVEAU RÉUSSI !"}</h1><p class="c">${hearts()}<br>+${gain} XP, bonus de vies +${b} XP</p><p>${last?"Tu as terminé la quête : tu connais les grandes étapes d’une opération d’aménagement. Relis ta fiche, puis rejoue le boss pour viser les 3 vies !":"Niveau suivant débloqué."}</p></div><button class="go" id="m">▶ ${last?"Rejouer le boss":"Retour à la carte"}</button>${last?'<button id="c">Retour à la carte</button>':""}`;
+ $("#m").onclick=last?()=>start(cur):map;if(last)$("#c").onclick=map;
+}
+function lose(){
+ A.innerHTML=hud()+`<div class="box"><h1 style="color:var(--bad)">GAME OVER</h1><p>Plus de vies ! Relis le tutoriel du niveau et retente : c’est comme ça qu’on apprend.</p></div><button class="go" id="r">▶ Réessayer</button><button id="m">Retour à la carte</button>`;
+ $("#r").onclick=()=>start(cur);$("#m").onclick=map;
+}
+title();
+</script></body></html>
