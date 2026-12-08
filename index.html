@@ -1,146 +1,160 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Quête de l’Aménageur</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=VT323&amp;display=swap">
+<title>Aménager, c’est comprendre – le podcast</title>
+<meta name="claude:search" content="Podcast audio en 5 épisodes qui raconte le cours de maîtrise d’ouvrage urbaine et projet de territoire : opération d’aménagement, NPNRU, modes opératoires, foncier, financement. La voix est celle de l’appareil, avec jingles et effets sonores générés. Transcription synchronisée.">
 <style>
-:root{--bg:#c9dca4;--pan:#eaf3d2;--ink:#1b2a16;--acc:#0f766e;--ok:#166534;--bad:#be123c;--ln:#6d28d9;--px:"Press Start 2P",ui-monospace,Menlo,monospace;--tx:"VT323",ui-monospace,Menlo,monospace;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14102b;--pan:#221a4a;--ink:#f2ecff;--acc:#35e0c2;--ok:#7dff6b;--bad:#ff5c8a;--ln:#7a5cff;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#14102b;--pan:#221a4a;--ink:#f2ecff;--acc:#35e0c2;--ok:#7dff6b;--bad:#ff5c8a;--ln:#7a5cff;color-scheme:dark}
+:root{--bg:#f4f1ea;--pan:#fffdf8;--ink:#1d2433;--mut:#5b6475;--acc:#b4232a;--ln:#d9d3c5;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151c;--pan:#1b2030;--ink:#eef0f5;--mut:#a3abbd;--acc:#ff6b6b;--ln:#2c3347;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151c;--pan:#1b2030;--ink:#eef0f5;--mut:#a3abbd;--acc:#ff6b6b;--ln:#2c3347;color-scheme:dark}
 html,body{margin:0;min-height:100%}
-body{background:var(--bg);color:var(--ink);font-family:var(--tx);font-size:23px;line-height:1.25;background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.06) 3px 4px)}
-#app{max-width:620px;margin:0 auto;padding:12px 14px 30px}
-.hud{display:flex;justify-content:space-between;font-family:var(--px);font-size:10px;padding:8px 0}
-.box{background:var(--pan);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ln);padding:14px;margin:10px 6px 14px 0}
-h1,h2{font-family:var(--px);line-height:1.6;margin:0 0 10px}
-h1{font-size:17px;text-align:center;color:var(--acc)}
-h2{font-size:11px}
-button{display:block;font-family:var(--px);font-size:10px;color:var(--ink);background:var(--pan);border:4px solid var(--ink);box-shadow:4px 4px 0 var(--ln);padding:12px;margin:8px 4px 8px 0;cursor:pointer;width:calc(100% - 4px);text-align:left;line-height:1.7}
-button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-button:active:not(:disabled){transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ln)}
-button:disabled{opacity:.5;cursor:default}
-button.go{background:var(--acc);color:var(--bg);text-align:center}
-button.ok,button.ok:disabled{background:var(--ok);color:var(--bg);opacity:1}
-button.bad,button.bad:disabled{background:var(--bad);color:var(--bg);opacity:1}
-.guide{display:flex;gap:14px;align-items:flex-start}
-.av{font-size:46px;line-height:1}
-.q{font-size:26px}
-.c{text-align:center}
-.big{font-size:56px;line-height:1.1}
-.blink{animation:b 1s steps(2) infinite}
-@keyframes b{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.blink{animation:none}}
-</style><script type='text/javascript' nonce='88jsofm56M3sHOTvhuH4nQ==' src='https://8a302c31-0993-49d0-8caf-8d0cd924fcc1.frame.claudeusercontent.com/ZuGlChEePyxXt4hzVo5z3rhwDJAge05LvLr1aZ1zcIGUf-42CY2VZKazoalzRCcu35h-sHUQQAhVaABP35rqy274pC7SA0lpW-oW5ufRi3mc3oX6WwEIdk1hUa16rvu4oxgi3rno7yrByiD1uyVlRwa4YgJ_PUCZGPzejU5hvOeM0yi2FsLBMiZU0ImnqjNd40OZqz-C_ETnKztwRIWmH_r4JcNgUWBjdD2NlyBmfAROdhJbaFNYCvN2j8-sl4Rui8T93UljkC3TtQ8ckxs6DyTFCGmXFkdQqmFrH5rVvOPmeNCmnRyYqDIHYr2o7SxKHvWMLvcY4VwvWCGfgx1YRsh8L1xK1POxlgWXsdSgF3xk2Hlp6nORaYORbXgA0Ucq7c4uIVqk45p5P3KMGt0pjGhpJvQU6A9uCdCf18s5OXngHRtFrft61t3DWuH93_GZRFFL-CyYLDMxgFp0r1-oR0kdjeHw6WdmNwVX7B2uIdE0Hig9_moRfeiGPZaMPgcWJzYsJpt9d66C5WYt1KhJfJZQ1xL2ujqN--0GAatadUFnUzSAcgQY1hokoSbsnQnvlLxLHqL1_FEspKXBPXDVZ48M9lFqaE7xlMFY_4qXtb_W0Wvq8zTcX9eVxmwRnIAs2OGPpDrenFB0pPc01sSnQHrnSEqeTWLfAIeNVhPZLVvX4wCHnV7ios1ios_9S7dsCsUXU3IPLqfpI_rUQfv1oQ'></script></head><body><div id="app"></div>
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,"Times New Roman",serif}
+#app{max-width:680px;margin:0 auto;padding:16px 16px 40px}
+h1{font:700 26px/1.2 Georgia,serif;margin:6px 0 2px}
+.sub{color:var(--mut);font:14px/1.4 system-ui,sans-serif;margin:0 0 14px}
+.card{background:var(--pan);border:1px solid var(--ln);border-radius:14px;padding:14px;margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:600 14px system-ui,sans-serif;color:var(--ink);background:var(--pan);border:1px solid var(--ln);border-radius:10px;padding:9px 12px;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#play{background:var(--acc);color:#fff;border-color:var(--acc);font-size:16px;padding:10px 20px}
+.eps button{width:100%;text-align:left;margin:4px 0}
+.eps button.on{border-color:var(--acc);box-shadow:inset 3px 0 0 var(--acc)}
+label{font:14px system-ui,sans-serif;color:var(--mut)}
+#tr{max-height:46vh;overflow:auto}
+#tr p{margin:0 0 10px;padding:4px 8px;border-radius:8px;border-left:3px solid transparent}
+#tr p.on{background:rgba(180,35,42,.12);border-left-color:var(--acc)}
+.note{font:13px/1.4 system-ui,sans-serif;color:var(--mut)}
+</style><script type='text/javascript' nonce='Etx+vA9lC7JY4CrF7SpT6w==' src='https://d48573b7-270a-4323-89d8-3a85b72497d9.frame.claudeusercontent.com/Q05Zv4uYXqbCnX5eaA237BiF8YXLEwrgGNyPmeBdSQ4akl1TgfaxrRT6GJcQFXsuPfxKMe7Qv4NsZXNfEphBwYojH1tLMPmtQcs7nuWkTvCP0OLvztpqNShBkyKD4WN3_0IaMjt8FJeNjLmjclssbCLezCR_F90DutkBaqJ_S-s_2KFtlpD_Sw0hbTru3dYhf0hzqgLkNAre5TOoiWbV3XHYr_gnnkbIIz8v3jqC_3c5FL6dhS_p7Zp7Qj7zoRJK5e1iAYKNCkuwp8HIv19t7XJX6A0td4wFcgX5NiK3tclyTBoDbjcZfPiB88NGViMMPHRAdlNsWJfDal_4QdptB1J6nob3VwgedbwiaHBqT2qChLpJpLdCBQ-Ueu4THQD0e7hrMnWgYJITh9q6zZOSEyClPWJMU_sNn84Zc5utAydYHJr7v9CCcY1WX2h_pWaZ70q6SBwIUvo84BkEk3Z7sFSQNGmhfbuA9-GcjLsolnRFbfCLx6YVQCm13qH-H4lBs7Orihqywkn89zrKbxuJs6qRQWkp_DUqzVfm6nh5gfWvMFecHCdXlTfuNRC0kSfuUVol7RFwehTECpr1qrxJvZLv9eSOVgz_p5lYByBVUIVT-AbziVDNUCrdnuo2ZEUt0MYYmkcBVKM9uCnLRQQnBpJTTvMpaagi8ivuwEuH1ebdhUe8b24uV8vGk4Vb4Jqa4xmQ-5yIU1NObb0sEj0Fyw'></script></head><body><div id="app">
+<h1>Aménager, c’est comprendre</h1>
+<p class="sub">Le podcast de ton cours de maîtrise d’ouvrage urbaine · 5 épisodes · voix de ton appareil, jingles et effets sonores</p>
+<div class="card"><div class="row"><button id="play">▶ Écouter</button><button id="prev" aria-label="Épisode précédent">⏮</button><button id="next" aria-label="Épisode suivant">⏭</button>
+<label>Vitesse <select id="rate"><option value=".85">Posée</option><option value=".95" selected="">Normale</option><option value="1.1">Rapide</option></select></label></div>
+<div class="row" style="margin-top:10px"><label>Voix <select id="voice"></select></label><label><input type="checkbox" id="fx" checked=""> Effets</label><label><input type="checkbox" id="mus" checked=""> Musique</label></div>
+<p class="note" id="info"></p></div>
+<div class="card eps" id="eps"></div>
+<div class="card" id="tr" aria-live="polite"></div>
+</div>
 <script>
-const Q=(q,a,b,c,e)=>({q,a:[a,b,c],e}),O=(q,o,e)=>({q,o,e});
-const L=[
-{n:"Le Village des Plans",i:"🏘️",t:[
-"Bienvenue, apprenti aménageur ! Je suis Maître Plan. Je t’accompagne dans ta quête : réussir ton contrôle de maîtrise d’ouvrage.",
-"Construire un immeuble, c’est poser une brique. Aménager, c’est préparer tout un morceau de ville : terrains, routes, réseaux, écoles, espaces publics.",
-"Une opération d’aménagement (OA) répond à l’article L300-1 du Code de l’urbanisme ET à 5 critères : initiative publique, équipements publics d’ampleur, complexité, taille du secteur, intervention foncière. Astuce : c’est public, gros, compliqué, et ça touche au foncier !"],c:[
-Q("Qui est à l’initiative d’une opération d’aménagement ?","Une personne publique (la collectivité)","Un promoteur privé seul","Les habitants seuls","Critère n°1 : l’initiative publique."),
-Q("Lequel N’EST PAS un critère d’une OA ?","Un seul permis de construire suffit","Des équipements publics d’ampleur","Une intervention foncière","Une OA est complexe et prépare tout un secteur, pas un simple permis."),
-Q("Quel article du Code de l’urbanisme définit l’OA ?","L300-1","L442-1 (lotissement)","L311-1 (ZAC)","L300-1 donne les objets d’une OA ; la jurisprudence ajoute 5 critères.")]},
-{n:"La Guilde des Acteurs",i:"🛡️",t:[
-"Une OA réunit de nombreux acteurs. Les élus décident et portent le projet. Le chef de projet pilote au quotidien et fait adhérer les partenaires.",
-"L’EPF achète du foncier, l’ANRU finance la rénovation urbaine, les bailleurs gèrent le logement social, les promoteurs construisent, les bureaux d’études conçoivent.",
-"Retiens : le maître d’ouvrage commande et paie ; le maître d’œuvre conçoit et suit les travaux ; l’AMO conseille le maître d’ouvrage."],c:[
-Q("Qui décide et porte politiquement le projet ?","Les élus","Le bureau d’études","Le promoteur","Les élus au cœur du processus : c’est une clé de réussite."),
-Q("Quel acteur achète du foncier avec des financements spécifiques ?","L’EPF","Le bailleur social","Le commissaire-enquêteur","L’établissement public foncier aide les collectivités à acheter des terrains."),
-Q("Le maître d’ouvrage, c’est celui qui…","commande et paie","conçoit les plans et suit le chantier","anime l’enquête publique","Celui qui conçoit et suit le chantier, c’est le maître d’œuvre."),
-Q("Qui coordonne l’opération et fait adhérer les partenaires ?","Le chef de projet","Le préfet","Le notaire","Il conduit l’opération, aide à décider et organise les validations.")]},
-{n:"Le Donjon des Études",i:"🏰",t:[
-"Avant de lancer une opération, on étudie ! Le chef de projet recrute une équipe pluridisciplinaire (architecte, paysagiste, sociologue, économiste…).",
-"Le diagnostic doit être exhaustif et honnête : milieu humain, physique (sol, topographie), naturel (faune, flore) et foncier. Puis on le partage et on hiérarchise les enjeux, car on ne peut pas tout régler d’un coup.",
-"Ensuite : parti pris et plan guide, plusieurs scénarios comparés (coût, faisabilité, avantages, risques), puis décision selon 4 faisabilités. Les études réglementaires (environnement…) peuvent tout bloquer : on les lance tôt !"],c:[
-O("Remets les étapes des études dans l’ordre !",["Diagnostic complet","Partage et hiérarchie des enjeux","Parti pris et plan guide","Comparaison des scénarios","Faisabilités et décision"],"Comprendre, partager, imaginer, comparer, décider."),
-Q("Quelles sont les 4 faisabilités ?","Technique, économique, réglementaire, politique","Sociale, culturelle, sportive, locale","Foncière, fiscale, civile, pénale","Elles conditionnent la décision de réaliser l’opération."),
-Q("Un bon diagnostic doit être…","exhaustif et honnête","rapide et rassurant","limité au foncier","Il doit être non complaisant pour orienter la décision."),
-Q("À Téteghem, pourquoi le terrain derrière la mairie a-t-il été refusé ?","Présence de biches (espèces protégées)","Manque d’argent","Refus des habitants","Une étude environnementale peut bloquer un projet : on la lance tôt.")]},
-{n:"La Place des Habitants",i:"🗣️",t:[
-"La participation des habitants a 5 niveaux. Beaucoup de collectivités pensent en faire, mais dépassent rarement le niveau 3.",
-"1 Informer (article de journal). 2 Sensibiliser (explication plus longue). 3 Consulter (on demande l’avis : enquête publique). 4 Concerter (on négocie). 5 Co-produire (décision commune).",
-"La concertation préalable est obligatoire pour une ZAC : son absence est un motif d’annulation."],c:[
-O("Range les 5 niveaux de participation, du plus faible au plus fort !",["Informer","Sensibiliser","Consulter","Concerter","Co-produire"],"Les collectivités dépassent rarement le niveau 3."),
-Q("Un article dans le journal municipal, c’est quel niveau ?","Niveau 1 : informer","Niveau 3 : consulter","Niveau 5 : co-produire","On informe sans faire participer à l’élaboration du projet."),
-Q("On demande l’avis des habitants par une enquête publique : quel niveau ?","Niveau 3 : consulter","Niveau 1 : informer","Niveau 5 : co-produire","L’avis est demandé, mais la collectivité n’est pas obligée de le suivre."),
-Q("Pour quel outil la concertation préalable est-elle obligatoire ?","La ZAC","Un simple permis de construire","Une vente amiable","Son absence ou son insuffisance est un motif d’annulation.")]},
-{n:"L’Atelier du Montage",i:"⚙️",t:[
-"Qui réalise ? En régie, la collectivité fait elle-même et porte tous les risques. En concession d’aménagement, un aménageur réalise après mise en concurrence et supporte tout ou partie des risques.",
-"La ZAC sert aux grosses opérations complexes : initiative publique, concertation, programme d’équipements publics, contrôle fort de la collectivité. Un lotissement, lui, divise des terrains.",
-"Financer : par défaut, la taxe d’aménagement (TA, 1 à 5 %). Trois alternatives : TA majorée (jusqu’à 20 %, décision de la commune), participation en ZAC, et PUP (contrat négocié avec un privé, 10 ans max)."],c:[
-Q("Dans une concession d’aménagement, qui supporte tout ou partie des risques ?","L’aménageur","Les habitants","Le commissaire-enquêteur","Le risque est transféré à l’aménageur."),
-Q("Quel mode laisse tous les risques à la collectivité ?","La régie","La concession","Le PUP","En régie, la collectivité est maître d’ouvrage à ses risques et périls."),
-Q("Pourquoi choisir une ZAC plutôt qu’un lotissement ?","Grosse opération complexe, initiative publique, équipements publics","Diviser trois terrains privés","Éviter toute concertation","Le lotissement divise des terrains ; la ZAC porte un vrai projet urbain."),
-Q("Qu’est-ce qu’un PUP ?","Un contrat négocié avec un privé qui finance des équipements","Une taxe fixée seule par la commune","Une enquête publique","Le privé paie la part d’équipements induite par son projet."),
-Q("Durée maximale d’un PUP ?","10 ans","3 ans","5 ans","ZAD 6 ans, TA majorée 3 ans reconductibles, DUP 5 ans, PUP 10 ans."),
-Q("Dans une ZAC (avec participation), la taxe d’aménagement est…","exonérée","doublée","la seule ressource","Elle est aussi exonérée dans un périmètre de PUP.")]},
-{n:"La Forteresse du Foncier",i:"🏯",t:[
-"Trois outils, trois sens. Préemption : la collectivité prend la place de l’acheteur d’un bien mis en vente. Délaissement : le propriétaire demande à la collectivité de lui acheter son bien. Expropriation : la collectivité force la vente.",
-"L’amiable est le premier réflexe ; l’expropriation est le dernier recours. Elle a une phase administrative (DUP, cessibilité) puis une phase judiciaire (le juge transfère la propriété et fixe l’indemnité).",
-"DUP : délibération motivée, dossier en préfecture, enquête publique, arrêté préfectoral valable 5 ans."],c:[
-Q("Préemption : la collectivité…","prend la place de l’acheteur d’un bien mis en vente","force le propriétaire à vendre","demande au propriétaire de lui céder","Elle profite d’une occasion de vente."),
-Q("Un propriétaire dans un périmètre de projet demande à la collectivité de lui acheter son bien : c’est…","le droit de délaissement","l’expropriation","la préemption","Le propriétaire force la main à la collectivité."),
-Q("Quel est le dernier recours foncier ?","L’expropriation","La voie amiable","La préemption","On commence par les outils les moins contraignants."),
-O("Remets la procédure d’expropriation dans l’ordre !",["Délibération motivée","Dossier déposé en préfecture","Enquête publique","Arrêté préfectoral de DUP","Enquête parcellaire et cessibilité","Le juge transfère la propriété"],"Administrative d’abord, judiciaire à la fin.")]},
-{n:"Le Boss : l’Examen",i:"👾",t:[
-"Dernier combat ! Questions pièges classiques de l’examen. Attention aux durées et aux confusions. Courage !"],c:[
-Q("Durée d’une ZAD ?","6 ans renouvelables","3 ans","10 ans maximum","Piège classique : ne confonds pas les durées."),
-Q("Durée minimale d’une enquête publique avec étude d’impact ?","1 mois","15 jours","1 semaine","Enquête environnementale : au moins 1 mois ; de droit commun : au moins 15 jours."),
-Q("Quel mode est le plus fréquent pour réaliser une OA ?","La concession d’aménagement","La cession foncière avec charges","La régie","Attention : la cession foncière avec charges n’est pas une procédure d’aménagement."),
-Q("Qui prononce le transfert de propriété lors d’une expropriation ?","Le juge de l’expropriation","Le préfet","Le maire","Phase administrative : DUP et cessibilité. Phase judiciaire : le juge."),
-Q("Quel taux maximal pour la TA majorée ?","20 %","5 %","10 %","Droit commun : 1 à 5 %. TA majorée : jusqu’à 20 %."),
-Q("Que faut-il faire avant de choisir un outil ?","Analyser contexte, foncier, financement et portage politique","Choisir la ZAC dans tous les cas","Attendre un promoteur","Il n’y a pas d’outil unique : chaque opération est différente.")]}
+const E=[
+{n:"Épisode 1 · L’opération d’aménagement et ses acteurs",s:[
+"@jingle",
+"Bienvenue dans « Aménager, c’est comprendre », le podcast qui transforme ton cours de maîtrise d’ouvrage urbaine en histoire claire. Épisode un : l’opération d’aménagement, les acteurs et les habitants.",
+"Le fil rouge tient en une phrase. Une collectivité lance un projet, vérifie qu’il est faisable, choisit qui le réalise, maîtrise les terrains, finance les équipements publics et associe les habitants. Il n’existe pas d’outil unique : on choisit selon le contexte, les objectifs, les contraintes, le foncier et le budget. Le management de projet répond à la complexité : des acteurs aux objectifs différents, plusieurs années de durée, un coût élevé et de nombreuses règles.",
+"@whoosh",
+"Construire ou aménager ? Construire, c’est un permis de construire et la fiscalité de droit commun. Aménager, c’est une O-A, opération d’aménagement : elle demande des procédures opérationnelles, des outils dédiés et une concertation préalable. L’article L300-1 du C-U, le Code de l’urbanisme, donne ses objectifs : projet urbain, habitat, activités économiques, équipements collectifs, lutte contre l’insalubrité, renouvellement urbain, patrimoine et espaces naturels.",
+"@chime",
+"Mais l’objet ne suffit pas. La jurisprudence, c’est-à-dire les décisions des juges, ajoute cinq critères cumulatifs. Retiens I-T-C-S-F. I : initiative publique. T : gros travaux d’équipements publics. C : complexité de mise en œuvre. S : secteur d’une certaine importance. F : intervention sur le foncier, donc sur les terrains. Exemple : un lotissement privé de six maisons n’est pas une opération d’aménagement. La démolition des tours de Jean Bart–Guynemer, à Saint-Pol-sur-Mer, en est une.",
+"@whoosh",
+"Qui pilote ? La M-O-U, maîtrise d’ouvrage urbaine, c’est la collectivité : les élus décident, et le chef de projet conduit l’opération au quotidien. Il aide à la décision, assure l’adhésion des partenaires, organise la validation et veille à la cohérence avec les politiques menées. Sa posture compte autant que son rôle : compétence technique, savoir-être, leadership.",
+"Le diagnostic foncier s’appuie sur quatre sources. Le cadastre : localisation, surface et propriétaire de chaque parcelle. Le relevé hypothécaire : les hypothèques et charges qui pèsent sur le bien. L’observatoire foncier : les prix du marché. Et l’estimation de France Domaine, service aujourd’hui nommé Direction de l’immobilier de l’État. Il débouche sur le plan d’action foncière : faut-il une D-U-P, déclaration d’utilité publique, et dans quel ordre acheter.",
+"Les acteurs. Les élus décident. L’E-P-F, établissement public foncier, achète les terrains. L’A-N-R-U, Agence nationale pour la rénovation urbaine, finance la rénovation. La Région et le Département sont des partenaires, souvent financeurs. Les bailleurs sociaux gèrent les logements, les promoteurs construisent, les bureaux d’études et l’agence d’urbanisme conçoivent, les associations et les habitants donnent leur point de vue.",
+"La gouvernance coordonne ces acteurs et crée des façons de faire communes. L’équipe projet évolue selon les phases : moyens internes, moyens externes comme l’A-M-O, assistance à maîtrise d’ouvrage, et la maîtrise d’œuvre qui conçoit et suit les travaux. À Saint-Pol : une cellule dédiée, une équipe par site, des réunions mensuelles, un COTECH, comité technique, et un COPIL, comité de pilotage, plus politique.",
+"@crowd",
+"Les cinq niveaux de participation des habitants. Un, informer : aucune participation à l’élaboration. Deux, sensibiliser : une formation pour comprendre les enjeux. Trois, consulter : l’avis est demandé, par exemple par l’enquête publique. Quatre, concerter : on négocie avec les habitants. Cinq, co-produire : la décision est commune. Le piège : l’enquête publique relève de la consultation, niveau trois.",
+"@ding",
+"Test rapide. Quels sont les cinq critères de la jurisprudence ? Quelle différence entre COTECH et COPIL ? À quel niveau se situe l’enquête publique ?",
+"@pause"]},
+{n:"Épisode 2 · NPNRU, Saint-Pol et phase d’études",s:[
+"@whoosh",
+"Épisode deux : le N-P-N-R-U, Saint-Pol-sur-Mer et la phase d’études.",
+"En 2003, la loi Borloo crée l’ANRU et lance le P-N-R-U, Programme national de rénovation urbaine, financé par des milliards d’euros de subventions. En 2014, le N-P-N-R-U, Nouveau programme national de renouvellement urbain, prend le relais et vise environ 450 Q-P-V, quartiers prioritaires de la politique de la ville, d’ici 2030. Son esprit : diversifier l’habitat, mieux répartir les logements sociaux à l’échelle de l’agglomération, ouvrir les quartiers enclavés, développer l’économie locale, réussir la transition écologique et accompagner les habitants, avec relogement, gestion de proximité pendant les chantiers, insertion par l’emploi et co-construction.",
+"@rumble",
+"Cap sur Saint-Pol-sur-Mer Ouest, dans le Dunkerquois : environ 1 000 logements, un enjeu national, de l’enclavement et des coupures urbaines. Trois sites, trois stratégies. Jean Bart–Guynemer, grand ensemble de tours : démolition en grande partie, remplacée par de petites résidences. La Cité des Cheminots, cité-jardin : revitalisation et densification avec des maisons. La Cité Liberté : densification et réaménagement de la place.",
+"La chronologie. 2016 : l’État classe le quartier d’intérêt national et l’agglomération devient porteur de projet. 2017 et 2018 : diagnostic, enquêtes auprès des habitants, scénarios, plan masse. 2019 : contractualisation avec l’ANRU. 2020 et 2021 : montage juridique, avec une Z-A-C, zone d’aménagement concerté, et une concession, plus concertation, étude d’impact et recrutement des architectes. 2022 : démarrage des travaux.",
+"@chime",
+"La phase d’études, dite pré-opérationnelle, suit six temps. Un : un cahier des charges et une équipe pluridisciplinaire. Deux : un diagnostic complet et honnête, plus le diagnostic foncier. Trois : le parti pris d’aménagement, traduit en plan guide, et la comparaison de plusieurs scénarios selon le coût, la faisabilité, les avantages et les risques. Quatre : les études réglementaires. Cinq : la décision sur quatre faisabilités. Six : l’accompagnement du changement, avec la mémoire du quartier, la gestion de proximité, les clauses d’insertion et le relogement.",
+"Les quatre faisabilités. Technique : le site le permet-il ? Économique : le marché et les finances suivent-ils ? Réglementaire : les procédures sont-elles respectées ? Politique : les élus peuvent-ils porter le projet ? Et le diagnostic urbain couvre trois milieux : humain, avec démographie, déplacements, patrimoine, projets voisins et réseaux ; physique, avec la portance et la pollution du sol et la topographie ; naturel, avec faune, flore et espèces protégées. Ce dernier point peut tout changer.",
+"@ding",
+"Test rapide. Quelle différence entre PNRU et NPNRU ? Quelle stratégie sur chacun des trois sites ? Pourquoi lancer tôt l’étude d’impact ?",
+"@pause"]},
+{n:"Épisode 3 · Modes opératoires et études réglementaires",s:[
+"@whoosh",
+"Épisode trois : qui réalise l’opération, et les études réglementaires.",
+"Le choix dépend des moyens de la collectivité, de ses terrains et du risque qu’elle accepte. Dans un mandat, le mandataire conduit les travaux, mais la collectivité porte le risque. Dans une cession foncière avec charges d’intérêt général, l’acquéreur conduit et porte le risque, mais le contrôle du résultat est difficile, et ce n’est pas une procédure d’aménagement. Dans une concession d’aménagement, l’aménageur est choisi après mise en concurrence, devient maître d’ouvrage et porte tout ou partie du risque. Enfin, avec une S-P-L, société publique locale, une S-P-L-A, société publique locale d’aménagement, une S-E-M, société d’économie mixte, ou une S-E-M-O-P, société d’économie mixte à opération unique, c’est la société qui conduit. Pour la S-P-L, pas de mise en concurrence, et le risque reste à la collectivité.",
+"@chime",
+"Dans une concession, l’aménageur doit au minimum faire les études, acheter et vendre les terrains, réaliser les travaux et commercialiser. Chaque année, il remet le C-R-A-C-L, compte rendu annuel à la collectivité locale. C’est l’outil de pilotage : bilan financier mis à jour, trésorerie, subventions, acquisitions et cessions, écarts et mesures correctives. À Saint-Pol, la concession pour Jean Bart–Guynemer et les Cheminots est confiée à la S-P-A-D, société publique de l’agglomération.",
+"Les études réglementaires sont imposées par la loi, surtout sur l’environnement, et peuvent changer le projet, voire l’arrêter. L’étude d’impact n’est pas automatique : la D-R-E-A-L, direction régionale de l’environnement, de l’aménagement et du logement, l’examine au cas par cas selon la sensibilité du site et du projet. Elle comprend l’état initial de l’environnement, un diagnostic faune-flore et un plan E-R-C : éviter d’abord, réduire ensuite, compenser en dernier recours. Puis viennent l’avis de l’autorité environnementale et l’enquête publique.",
+"Autres études : la sûreté et la sécurité publique, avec diagnostic du quartier, mesures et analyse des risques ; la loi sur l’eau, avec une étude hydraulique sur les eaux pluviales et usées ; et l’archéologie préventive.",
+"@stamp",
+"Deux cas réels. À Grande-Synthe, dans le quartier du Basroch, l’étude environnementale révèle une très grande sensibilité du site : le projet n’est pas autorisé, car trop dommageable pour le milieu naturel. À Téteghem, la commune veut construire sur le dernier terrain derrière la mairie, mais l’autorité refuse, car des biches y vivent, un habitat d’espèces protégées. L’impact ne pouvait pas être évité. À retenir : ces études se lancent très en amont, car elles sont longues et peuvent faire échouer un projet déjà avancé.",
+"@ding",
+"Test rapide. Qui porte le risque dans un mandat, une concession, une S-P-L ? Pourquoi la cession avec charges n’est-elle pas une procédure d’aménagement ? À quoi sert le C-R-A-C-L ? Dans quel ordre s’applique l’E-R-C ?",
+"@pause"]},
+{n:"Épisode 4 · Maîtriser le foncier",s:[
+"@whoosh",
+"Épisode quatre : maîtriser le foncier. Pourquoi acquérir tôt ? Parce que la maîtrise foncière prend des années, que la connaissance d’un projet attire la spéculation, donc il faut acheter avant la hausse des prix, et que l’ouverture à l’urbanisation rend certains acteurs privés opportunistes.",
+"Première voie : la préemption. La collectivité se substitue à l’acheteur lors d’une vente dans un périmètre défini, pour un motif d’intérêt général prévu par le Code de l’urbanisme. Le D-P-U, droit de préemption urbain, est instauré par la commune en zones U et A-U, urbaines et à urbaniser. Le D-P-U-R, D-P-U renforcé, inclut les copropriétés et les immeubles de moins de dix ans. La Z-A-D, zone d’aménagement différé, donne un droit de priorité sur les ventes, six ans renouvelables ; mais c’est le propriétaire qui décide de vendre.",
+"Deuxième voie : l’amiable, à privilégier dès le départ : achat, échange, dons et legs. D’abord des acquisitions au fil de l’eau si le prix est acceptable, estimé par France Domaine, puis des acquisitions ciblées pour limiter le portage foncier. Pour négocier : établir une relation, présenter l’offre en étant convaincu du prix juste, proposer des facilités comme le différé de jouissance, dissuader les objections, garder le contact.",
+"@stamp",
+"Troisième voie : l’expropriation. L’initiative vient de la collectivité, la décision du préfet, représentant de l’État, et le bénéficiaire est souvent l’aménageur. C’est le seul moyen face au refus d’un propriétaire privé, et une arme dissuasive qui accélère les accords amiables ; mais elle renchérit le foncier et expose à un risque de recours élevé. Deux phases. Administrative : la D-U-P, déclaration d’utilité publique, puis la cessibilité des terrains non acquis à l’amiable. Judiciaire : l’ordonnance d’expropriation, puis les jugements qui fixent les indemnités de dépossession.",
+"La D-U-P en sept étapes. Un : dossier déposé en cinq exemplaires. Deux : recevabilité examinée par l’État, deux à trois mois. Trois : enquête organisée par le préfet, quatre à huit semaines. Quatre : enquête de quinze jours minimum en droit commun, un mois si elle est environnementale. Cinq : rapport du commissaire-enquêteur sous un mois. Six : le cas échéant, délibération ou déclaration de projet. Sept : arrêté préfectoral de D-U-P.",
+"Le dossier contient six pièces : le plan de situation ; la notice explicative, pièce maîtresse lisible par tous, qui démontre l’utilité publique ; l’estimation de France Domaine ; le plan général des travaux ; les caractéristiques principales des ouvrages les plus importants, dont l’absence rend la D-U-P illégale ; et l’appréciation sommaire des dépenses. La D-U-P vaut cinq ans maximum : dans ce délai, le juge doit avoir prononcé l’ordonnance de transfert de propriété. Au-delà, elle est caduque et il faut une nouvelle enquête.",
+"Le commissaire-enquêteur, désigné par le président du tribunal administratif, est indépendant et impartial. Avant l’enquête, il examine le dossier ; pendant, il reste disponible pour le public ; après, il rend sous un mois un rapport et un avis favorable, favorable avec réserves ou défavorable. La déclaration de projet confirme l’intérêt général et se transmet au préfet sous six mois ; elle n’est obligatoire que si l’enquête suit le Code de l’environnement et si l’expropriation est au profit d’une collectivité ou de son établissement public.",
+"Enfin, l’enquête parcellaire, ou cessibilité, identifie précisément les parcelles à exproprier et leurs propriétaires. Elle dure quinze jours minimum et peut se tenir en même temps que l’enquête de D-U-P si parcelles et propriétaires sont déjà connus. Le public ne conteste que les limites des biens et l’identité des propriétaires, par écrit uniquement. Schéma d’ensemble : amiable, puis préemption ou Z-A-D ; si refus, D-U-P, enquête parcellaire, ordonnance d’expropriation, indemnités fixées par le juge.",
+"@ding",
+"Test rapide. Quelles sont les deux phases de l’expropriation ? Combien de temps vaut une D-U-P ? Quand la déclaration de projet est-elle obligatoire ?",
+"@pause"]},
+{n:"Épisode 5 · Financer les équipements publics",s:[
+"@whoosh",
+"Épisode cinq : financer les équipements publics.",
+"@coin",
+"Par défaut, c’est la T-A, taxe d’aménagement. Elle est payée par tous ceux qui construisent, à un taux communal de un à cinq pour cent. Calcul : surface de plancher fiscale, multipliée par une valeur forfaitaire annuelle, multipliée par le taux, avec un abattement de cinquante pour cent sur la part de logement social. Paiement à douze, puis vingt-quatre mois.",
+"Pour obtenir davantage, la collectivité choisit un régime alternatif, avec trois outils. Premier outil : la T-A à taux renforcé, article L331-15. Jusqu’à vingt pour cent, dans les secteurs de projet urbain, quand il faut de gros travaux de voirie ou de réseaux, de nouveaux équipements publics, ou quand la capacité des équipements existants est dépassée. Décision unilatérale de la collectivité, pour au moins trois ans reconductibles, et elle ne finance que la fraction induite. Le secteur doit être délimité et fondé sur un P-E-P, programme des équipements publics, lui-même appuyé sur des O-A-P, orientations d’aménagement et de programmation du P-L-U, plan local d’urbanisme.",
+"Deuxième outil : la participation en Z-A-C. L’aménageur finance tout ou partie des équipements, et la taxe d’aménagement est supprimée dans la zone. Il se rembourse par les cessions de charges foncières, ou par une convention de participation avec les constructeurs autonomes.",
+"Troisième outil : le P-U-P, projet urbain partenarial. C’est une convention négociée entre la collectivité et un opérateur privé, qui prend l’initiative de l’opération et finance les équipements nécessaires. Durée maximale : dix ans. Seulement dans une commune dotée d’un P-L-U, d’un P-O-S, plan d’occupation des sols, ou d’un P-S-M-V, plan de sauvegarde et de mise en valeur, en zone U ou A-U. Montant librement négocié mais plafonné : P-U-P égale Eq fois Pi. Eq, c’est le coût de l’équipement moins les subventions ; Pi, la part induite par l’opération.",
+"Exemple : une école à deux millions d’euros, avec cinq cent mille euros de subventions. Eq vaut un million cinq cent mille euros. L’opération génère quarante pour cent des besoins, donc Pi vaut zéro virgule quatre. Plafond : six cent mille euros. Avantages du P-U-P : liberté contractuelle, préfinancement, aucun risque financier pour la collectivité. Inconvénients : une négociation avertie, aucun constructeur n’est obligé de signer, et aucun droit acquis sur les règles d’urbanisme.",
+"@chime",
+"Quatre principes encadrent tout cela. Un : lien direct et proportionnalité, l’opération ne paie que ce dont elle a besoin. Deux : non-cumul, on ne paie pas deux fois le même équipement. Trois : égalité, même paiement pour un même type de construction. Quatre : droit à répétition, si la collectivité ne réalise pas les équipements, le constructeur peut demander le remboursement. Le P-E-P soutient l’ensemble : pour chaque équipement, lequel, qui est maître d’ouvrage, où, quelle surface, quel coût, et qui le gérera ensuite.",
+"Exonérations de T-A. De plein droit : constructions du service public, logements P-L-A-I, prêts locatifs aidés d’intégration, locaux agricoles, constructions en périmètre d’O-I-N, opération d’intérêt national, de Z-A-C et de P-U-P, aménagements prescrits par un P-P-R-I, plan de prévention des risques d’inondation, et reconstruction de locaux sinistrés. Facultatives, sur délibération : logements aidés par un prêt de l’État hors P-L-A-I, et cinquante pour cent de la surface au-delà de cent mètres carrés pour les résidences principales financées par un P-T-Z, prêt à taux zéro.",
+"@stamp",
+"Les durées. Z-A-D : six ans renouvelables. T-A majorée : trois ans reconductibles. P-U-P : dix ans maximum. D-U-P : cinq ans maximum. Enquête publique : un mois minimum avec étude d’impact, quinze jours sinon. Rapport du commissaire-enquêteur : un mois. T-A payée à douze puis vingt-quatre mois. Déclaration de projet : six mois. Enquête parcellaire : quinze jours minimum. Mnémotechnique : trois, cinq, six, dix, comme T-A majorée, D-U-P, Z-A-D, P-U-P. Et la T-A ne s’applique ni en Z-A-C ni en P-U-P.",
+"Quatre pièges classiques. Un : confondre cession foncière avec charges et concession d’aménagement. Deux : mélanger les durées trois, cinq, six, dix ans. Trois : confondre enquête environnementale, un mois, et enquête de droit commun, quinze jours. Quatre : oublier que l’expropriation a une phase administrative puis une phase judiciaire.",
+"@jingle",
+"Voilà, c’est la fin de cette série. Relis ta fiche, refais les tests rapides, et à bientôt dans « Aménager, c’est comprendre »."]}
 ];
-const $=s=>document.querySelector(s),sh=a=>[...a].sort(()=>Math.random()-.5),A=$("#app");
-let S={xp:0,open:1},cur,hp,si,steps,gain,T,typing;
-const hearts=()=>"❤️".repeat(hp)+"🖤".repeat(3-hp);
-const hud=x=>`<div class="hud"><span>XP ${S.xp}</span><span>${x||""}</span></div>`;
-function title(){A.innerHTML=`<div class="box"><h1>QUÊTE DE L’AMÉNAGEUR</h1><p class="c">Apprends la maîtrise d’ouvrage urbaine, niveau par niveau.</p><p class="c big">🏗️</p></div><button class="go blink" id="s">▶ START</button>`;$("#s").onclick=map}
-function map(){A.innerHTML=hud("CARTE")+`<h2>Choisis ton niveau</h2>`+L.map((l,i)=>`<button data-i="${i}" ${i<S.open?"":"disabled"}>${i<S.open?l.i:"🔒"} Niveau ${i+1} : ${l.n}</button>`).join("");A.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>start(+b.dataset.i))}
-function start(i){cur=i;hp=3;si=0;gain=0;steps=[...L[i].t.map(x=>({x})),...L[i].c];step()}
+const $=s=>document.querySelector(s);
+let ep=0,i=0,L=[],playing=false,tok=0,V=null,voices=[],ac,fxg,mg,nb,mus,tm;
+const WAIT={jingle:1800,whoosh:900,chime:1300,rumble:1700,crowd:1700,ding:1000,stamp:700,coin:700,pause:4500};
+function au(){if(!ac){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;ac=new C();fxg=ac.createGain();fxg.gain.value=.9;fxg.connect(ac.destination);mg=ac.createGain();mg.gain.value=1;mg.connect(ac.destination);nb=ac.createBuffer(1,ac.sampleRate*2,ac.sampleRate);const d=nb.getChannelData(0);for(let k=0;k<d.length;k++)d[k]=Math.random()*2-1}ac.resume()}
+function tone(f,t,d,ty,v,f2,dst){const o=ac.createOscillator(),g=ac.createGain();o.type=ty||"sine";o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(dst||fxg);o.start(t);o.stop(t+d+.05)}
+function noise(t,d,f0,f1,v,ty){const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=nb;f.type=ty||"bandpass";f.frequency.setValueAtTime(f0,t);f.frequency.exponentialRampToValueAtTime(f1,t+d);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v,t+d*.3);g.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(f);f.connect(g);g.connect(fxg);s.start(t);s.stop(t+d+.05)}
+const FX={
+jingle:t=>[523,659,784,1047,784,1047].forEach((f,k)=>tone(f,t+k*.16,.6,"triangle",.2)),
+whoosh:t=>noise(t,.8,300,3500,.35),
+chime:t=>{tone(1319,t,1.1,"sine",.18);tone(1976,t+.02,.9,"sine",.1)},
+stamp:t=>{tone(110,t,.25,"sine",.5,40);noise(t,.12,2000,600,.35)},
+coin:t=>{tone(1568,t,.08,"square",.07);tone(2093,t+.08,.5,"square",.07)},
+rumble:t=>noise(t,1.6,160,50,.7,"lowpass"),
+crowd:t=>{noise(t,1.7,700,450,.12);noise(t+.1,1.5,500,800,.1)},
+ding:t=>{tone(880,t,.5,"sine",.22);tone(1175,t+.22,.7,"sine",.22)}};
+function fx(n){if(n=="pause"||!$("#fx").checked||!ac)return;FX[n]&&FX[n](ac.currentTime+.02)}
+function music(){clearInterval(mus);if(!ac||!$("#mus").checked||!playing)return;const ch=[[220,262,330],[175,220,262],[262,330,392],[196,247,294]];let k=0;const p=()=>{const t=ac.currentTime;ch[k++%4].forEach(f=>tone(f,t,4.4,"triangle",.022,null,mg))};p();mus=setInterval(p,4000)}
+function build(){L=[];E[ep].s.forEach(x=>{if(x[0]=="@")L.push({fx:x.slice(1)});else(x.match(/[^.!?]+[.!?]+/g)||[x]).forEach(t=>L.push({t:t.trim()}))});
+$("#tr").innerHTML=L.map((o,k)=>o.t?`<p data-i="${k}">${o.t}</p>`:"").join("");
+document.querySelectorAll("#eps button").forEach((b,k)=>b.classList.toggle("on",k==ep))}
+function mark(){document.querySelectorAll("#tr p").forEach(p=>p.classList.toggle("on",+p.dataset.i==i));const p=$(`#tr p[data-i="${i}"]`);if(p)p.scrollIntoView({block:"center",behavior:"smooth"})}
 function step(){
- if(si>=steps.length)return win();
- const s=steps[si];
- if(s.x!==undefined){
-  A.innerHTML=hud(hearts())+`<div class="box guide"><div class="av">🧙</div><div><h2>Niveau ${cur+1} : ${L[cur].n}</h2><div id="t" style="min-height:130px"></div></div></div><button class="go" id="n">▶ SUIVANT</button>`;
-  const el=$("#t");let i=0;typing=true;clearInterval(T);
-  T=setInterval(()=>{el.textContent=s.x.slice(0,++i);if(i>=s.x.length){clearInterval(T);typing=false}},14);
-  $("#n").onclick=()=>{if(typing){clearInterval(T);el.textContent=s.x;typing=false}else{si++;step()}};
- }else if(s.a)qcm(s);else ord(s);
+ const my=++tok;clearTimeout(tm);if(!playing)return;
+ if(i>=L.length){if(ep<E.length-1){ep++;i=0;build();fx("whoosh");tm=setTimeout(step,900)}else{playing=false;$("#play").textContent="▶ Réécouter";ep=0;i=0;build();music()}return}
+ const it=L[i],nx=()=>{if(my==tok){i++;step()}};
+ if(it.fx){fx(it.fx);tm=setTimeout(nx,WAIT[it.fx]||800);return}
+ mark();
+ if(window.speechSynthesis&&V){const u=new SpeechSynthesisUtterance(it.t);u.voice=V;u.lang=V.lang;u.rate=+$("#rate").value;u.onend=nx;u.onerror=nx;speechSynthesis.speak(u)}
+ else tm=setTimeout(nx,Math.max(1500,it.t.length*75/+$("#rate").value))
 }
-function qcm(s){
- const o=sh(s.a.map((t,i)=>({t,r:!i})));
- A.innerHTML=hud(hearts())+`<div class="box"><div class="q">${s.q}</div></div>`+o.map((x,i)=>`<button data-i="${i}">${x.t}</button>`).join("")+`<div id="f"></div>`;
- const B=[...A.querySelectorAll("[data-i]")];
- B.forEach((b,i)=>b.onclick=()=>{
-  B.forEach((c,j)=>{c.disabled=true;if(o[j].r)c.classList.add("ok")});
-  if(o[i].r)gain+=10;else{b.classList.add("bad");hp--}
-  A.querySelector(".hud span:last-child").textContent=hearts();
-  $("#f").innerHTML=`<div class="box"><b>${o[i].r?"✔ Bien joué ! +10 XP":"✘ Aïe ! −1 vie"}</b><br>${s.e}</div><button class="go" id="n">▶ SUIVANT</button>`;
-  $("#n").onclick=()=>{if(hp<=0)return lose();si++;step()};
- });
-}
-function ord(s,p=[],m=""){
- const pool=s.o.slice().sort((a,b)=>(a.length*7%5)-(b.length*7%5)||b.localeCompare(a));
- const fin=p.length==s.o.length;
- A.innerHTML=hud(hearts())+`<div class="box"><div class="q">${s.q}</div><p>${p.map((x,i)=>`${i+1}. ${x}`).join("<br>")||"Choisis la 1re étape…"}</p>${m?`<b>${m}</b>`:""}</div>`+
- (fin?`<div class="box"><b>✔ Parfait ! +${s.o.length*4} XP</b><br>${s.e}</div><button class="go" id="n">▶ SUIVANT</button>`:pool.filter(x=>!p.includes(x)).map(x=>`<button data-x="${x}">${x}</button>`).join(""));
- A.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>{
-  const x=b.dataset.x;
-  if(x===s.o[p.length]){gain+=4;ord(s,[...p,x])}
-  else{hp--;if(hp<=0)return lose();ord(s,p,"✘ Pas celui-là ! −1 vie")}
- });
- const n=$("#n");if(n)n.onclick=()=>{si++;step()};
-}
-function win(){
- const b=hp*5,last=cur==L.length-1;S.xp+=gain+b;S.open=Math.max(S.open,cur+2);
- A.innerHTML=hud()+`<div class="box"><h1>${last?"🏆 DIPLÔME !":"NIVEAU RÉUSSI !"}</h1><p class="c">${hearts()}<br>+${gain} XP, bonus de vies +${b} XP</p><p>${last?"Tu as terminé la quête : tu connais les grandes étapes d’une opération d’aménagement. Relis ta fiche, puis rejoue le boss pour viser les 3 vies !":"Niveau suivant débloqué."}</p></div><button class="go" id="m">▶ ${last?"Rejouer le boss":"Retour à la carte"}</button>${last?'<button id="c">Retour à la carte</button>':""}`;
- $("#m").onclick=last?()=>start(cur):map;if(last)$("#c").onclick=map;
-}
-function lose(){
- A.innerHTML=hud()+`<div class="box"><h1 style="color:var(--bad)">GAME OVER</h1><p>Plus de vies ! Relis le tutoriel du niveau et retente : c’est comme ça qu’on apprend.</p></div><button class="go" id="r">▶ Réessayer</button><button id="m">Retour à la carte</button>`;
- $("#r").onclick=()=>start(cur);$("#m").onclick=map;
-}
-title();
+function stop(){playing=false;tok++;clearTimeout(tm);if(window.speechSynthesis)speechSynthesis.cancel();clearInterval(mus);$("#play").textContent="▶ Écouter"}
+function go(){au();playing=true;$("#play").textContent="⏸ Pause";music();step()}
+function pickVoices(){if(!window.speechSynthesis)return;voices=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang));
+ const sc=v=>(/natural|neural|online|premium|enhanced|google/i.test(v.name)?3:0)+(/fr-FR/i.test(v.lang)?1:0);voices.sort((a,b)=>sc(b)-sc(a));
+ $("#voice").innerHTML=voices.map((v,k)=>`<option value="${k}">${v.name}</option>`).join("")||`<option>Aucune voix française</option>`;
+ V=voices[0]||null;$("#info").textContent=V?"La voix vient de ton appareil. Si elle te paraît robotique, essaie une autre voix de la liste (les voix « Natural », « Premium » ou « Google » sont les plus naturelles).":"Aucune voix française détectée : la transcription défile quand même au rythme de lecture, avec les effets sonores."}
+$("#eps").innerHTML=E.map((e,k)=>`<button data-k="${k}">${e.n}</button>`).join("");
+$("#eps").onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;const w=playing;stop();ep=+b.dataset.k;i=0;build();if(w)go()};
+$("#play").onclick=()=>playing?stop():go();
+$("#next").onclick=()=>{const w=playing;stop();ep=Math.min(E.length-1,ep+1);i=0;build();if(w)go()};
+$("#prev").onclick=()=>{const w=playing;stop();ep=Math.max(0,ep-1);i=0;build();if(w)go()};
+$("#voice").onchange=e=>{V=voices[+e.target.value]||null;if(playing){const k=i;stop();i=k;playing=true;$("#play").textContent="⏸ Pause";music();step()}};
+$("#mus").onchange=()=>{au();music()};
+if(window.speechSynthesis){pickVoices();speechSynthesis.onvoiceschanged=pickVoices}else pickVoices();
+build();
 </script></body></html>
